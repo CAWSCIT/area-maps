@@ -663,7 +663,9 @@
       "properties": {
         "Name": "Wisconsin",
         "Region": "Midwest",
-        "WSCRecognized": null
+        "WSCRecognized": null,
+        "Website": "https://www.cawisconsin.org/",
+        "Hotline": "+14144455433"
       },
       "geometry": {
         "type": "Polygon",
@@ -1175,7 +1177,8 @@
         "Name": "Indiana",
         "Region": "Midwest",
         "WSCRecognized": null,
-        "Website": "https://www.indiana-ca.org"
+        "Website": "https://indianapolisca.com/",
+        "Hotline": "+13179094514"
       },
       "geometry": {
         "type": "Polygon",
