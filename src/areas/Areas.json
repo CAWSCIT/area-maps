@@ -3960,7 +3960,9 @@
       "properties": {
         "Name": "Belgium",
         "Region": "Mainland Europe",
-        "WSCRecognized": null
+        "WSCRecognized": null,
+        "Website": "https://ca-belgium.be/",
+        "Hotline": "+32471069093"
       },
       "geometry": {
         "type": "Polygon",
